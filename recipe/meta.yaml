@@ -33,6 +33,7 @@ requirements:
     - ipywidgets
     - matplotlib-base
     - pims >=0.3.3
+    - tiled-client
     - tzlocal
 
 test:
